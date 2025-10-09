@@ -4,17 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="responsive.css">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <title>My Portfolio</title>
+    <title>Professional Portfolio</title>
 </head>
 <body>
-    <header id="navbar">
+    <header id="navbar"> 
         <div class="logo-div">
             <img src="Graphics/logo1.png" alt="Logo" id="logo-img">
             <div class="brand-text">
-                <h1 id="brand-name"><span>Kunal Code</span></h2>
-                <p id="tagline">Code for Future</p>
+                <h1 id="brand-name"><span>KunalWeb</span></h2>
+                <p id="tagline">CraftedByMe</p>
             </div>
         </div>
         <ul id="nav-links">
@@ -24,18 +25,24 @@
             <li><a href="#project">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
-        <button id="theme-toggle" title="Toggle Theme">
+        <button class="dark-mode" title="Toggle Theme">
             <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger-menu" title="Menu" aria-label="Menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
         </button>
     </header>
     <section id="home">
         <div class="home-content">
             <h5 id="badge">Hello,</h5>
             <h1>My name is<span> KUNAL RATHOR</span></h1>
-            <h2>I'm a <span>Web Developer</span></h2> 
+            <h2>I'm a <span>Web Designer</span></h2> 
             <p>I am a passionate web developer with expertise in creating dynamic and responsive websites. Explore my portfolio to see my work and skills.</p>
-            <a class="home-btn" href="https://github.com/kartikrathor-coder"><i class="fab fa-github"></i>Visit Github</a>
-            <button class="resume-btn" onclick=""><i class="fas fa-download"></i>Download Resume</button>
+            <a class="home-btn" href="https://github.com/kartikrathor-coder"><i class="fab fa-github"></i> Visit Github</a>
+            <button class="home-btn" onclick=""><i class="fas fa-download"></i> Download Resume</button>
+            <a class="home-btn" href="https://www.linkedin.com/in/kunal-rathor-1536102a1/"><i class="fab fa-linkedin"> Visit Linkedin</i></a>
         </div>
         <div class="home-img">
             <img src="Graphics/Kunal.jpg" alt="home-img" />
@@ -192,5 +199,6 @@
             Copyright &copy; www.kunalcode.com. All Rights Reserved. Privacy Policy | Terms of Service
         </div>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>

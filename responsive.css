@@ -1,0 +1,212 @@
+@media (max-width: 768px) {
+    /*Global Style*/
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+        background: #f9f9f9;
+        color: #333;
+        line-height: 1.6;
+        font-size: 16px;
+    }
+
+
+    /*Navbar*/
+    #navbar {
+        padding: 10px 20px;
+    }
+
+    #brand-name {
+        font-size: 20px;
+    }
+
+    #tagline {
+        font-size: 12px;
+    }
+
+    #nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 65%;
+        background: rgba(30, 30, 30, 0.95);
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+    }
+
+    #navbar.active #nav-links {
+        display: flex;
+    }
+
+    #nav-links li {
+        margin: 15px 0;
+        width: 80%;
+        text-align: center;
+    }
+
+    #nav-links li a {
+        font-size: 1.3rem;
+        color: #fff;
+    }
+
+    #nav-links li a:hover {
+        color: #04f297;
+    }
+
+    #hamburger-menu {
+        display: flex;
+    }
+
+    
+    /*Hero Section*/
+    #home {
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+
+    .home-content {
+        text-align: center;
+        flex: none;
+    }
+
+    .home-content h1 {
+        font-size: 36px;
+    }
+
+    .home-content h2 {
+        font-size: 30px;
+    }
+
+    .home-img {
+        flex: none;
+        order: -1;
+    }
+
+    .home-img img {
+        max-width: 250px;
+    }
+
+    .home-btn {
+        display: inline-block;
+        margin: 10px 5px;
+        padding: 10px 15px;
+        font-size: 16px;
+    }
+
+
+    /*About Section*/
+    .skills-container {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+    }
+
+    .skill {
+        padding: 25px 15px;
+    }
+
+    #skill-section h2 {
+        font-size: 32px;
+    }
+
+    #skill-section p {
+        font-size: 18px;
+    }
+
+
+    /*Experience Section*/
+    .experience-cards {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+    }
+
+    .experience-card {
+        padding: 25px 15px;
+    }
+
+    #experience h2 {
+        font-size: 32px;
+    }
+
+    #experience p {
+        font-size: 18px;
+    }
+
+    .experience-card h3 {
+        font-size: 22px;
+    }
+
+    .experience-card h4 {
+        font-size: 18px;
+    }
+
+    .experience-card img {
+        width: 80px;
+        height: 80px;
+    }
+
+
+    /*Projects Section*/
+    .project-cards {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+    }
+
+    .project-card {
+        padding: 15px;
+    }
+
+    .project-card img {
+        height: 150px;
+    }
+
+    #project h2 {
+        font-size: 32px;
+    }
+
+    #project p {
+        font-size: 18px;
+    }
+
+
+    /*Contact Section*/
+    .contact-divs {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 1rem;
+    }
+
+    #contact h2 {
+        font-size: 32px;
+    }
+
+    #contact p {
+        font-size: 18px;
+    }
+
+    #cta-section {
+        margin: 30px 10px;
+        padding: 20px;
+    }
+
+    #cta-section h2 {
+        font-size: 1.5rem;
+    }
+
+    #contact-form {
+        flex-direction: column;
+        padding: 1.5rem;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 0.6rem;
+    }
+}
